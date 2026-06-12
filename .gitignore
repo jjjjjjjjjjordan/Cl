@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+frontend/dist/
+
+# Runtime data (SQLite DB, WAL files, screenshots) — never commit these
+data/db/
+data/screenshots/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Logs / env
+*.log
+.env
+
+# OS noise
+.DS_Store

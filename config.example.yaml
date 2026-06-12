@@ -1,0 +1,80 @@
+# =============================================================================
+# Data Broker Removal — Personal Configuration
+# =============================================================================
+# This is the ONLY file you need to edit. Put YOUR personal information here.
+# Copy this file to "config.yaml" (in the same folder) and fill in your details.
+#
+#   cp config.example.yaml config.yaml
+#
+# Nothing in this file is sent anywhere except to the data-broker websites you
+# are asking to remove you. It stays on your own computer / container.
+# =============================================================================
+
+user:
+  # Your full legal name, exactly as it likely appears in public records.
+  full_name: "Jane Q. Public"
+
+  # Other names you have used (maiden name, nicknames, misspellings brokers use).
+  aliases:
+    - "Jane Public"
+    - "Jane Doe"
+
+  # Where you live now.
+  current_address:
+    street: "123 Main St"
+    city: "Springfield"
+    state: "IL"
+    zip: "62704"
+    country: "USA"
+
+  # Previous addresses (last ~10 years). Brokers often index by old addresses.
+  past_addresses:
+    - street: "456 Oak Ave"
+      city: "Chicago"
+      state: "IL"
+      zip: "60601"
+      country: "USA"
+
+  # Every email address that may be tied to you in public records.
+  email_addresses:
+    - "jane.public@example.com"
+    - "jqp1990@example.com"
+
+  # Phone numbers tied to you.
+  phone_numbers:
+    - "+1 555 123 4567"
+
+  # Used by some brokers to verify identity. Format: YYYY-MM-DD.
+  date_of_birth: "1990-04-15"
+
+  # Relatives are frequently listed on broker profiles and can help confirm a
+  # listing is yours. First/last name is enough.
+  relatives:
+    - "John Public"
+    - "Mary Public"
+
+# -----------------------------------------------------------------------------
+# Removal inbox
+# -----------------------------------------------------------------------------
+# Strongly recommended: create a brand-new email address used ONLY for these
+# removals (e.g. a free Gmail/Proton account). Verification links arrive here.
+# Phase 1 does not read your email automatically — these fields are used in
+# Phase 2's email monitor. You can leave them blank for now.
+removal_email: "myremovals@example.com"
+removal_email_password: ""
+imap_host: "imap.gmail.com"
+imap_port: 993
+
+# -----------------------------------------------------------------------------
+# CAPTCHA solving (used in Phase 3 only — leave blank for Phase 1)
+# -----------------------------------------------------------------------------
+# Sign up at https://2captcha.com and paste your API key here when you reach
+# the automated-submission phases.
+twocaptcha_key: ""
+
+# -----------------------------------------------------------------------------
+# Optional residential proxy (Phase 3 — leave blank). Not implemented yet.
+# -----------------------------------------------------------------------------
+proxy:
+  enabled: false
+  url: ""

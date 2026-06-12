@@ -1,0 +1,43 @@
+# =============================================================================
+# Data Broker Removal — Personal Configuration
+# =============================================================================
+# >>> EDIT THIS FILE WITH YOUR OWN INFORMATION. <<<
+# These are placeholder/example values so the app boots on first run. The
+# dashboard will warn you until you replace them with your real details.
+# See config.example.yaml for full documentation of every field.
+# =============================================================================
+
+user:
+  full_name: "Jane Q. Public"
+  aliases:
+    - "Jane Public"
+  current_address:
+    street: "123 Main St"
+    city: "Springfield"
+    state: "IL"
+    zip: "62704"
+    country: "USA"
+  past_addresses:
+    - street: "456 Oak Ave"
+      city: "Chicago"
+      state: "IL"
+      zip: "60601"
+      country: "USA"
+  email_addresses:
+    - "jane.public@example.com"
+  phone_numbers:
+    - "+1 555 123 4567"
+  date_of_birth: "1990-04-15"
+  relatives:
+    - "John Public"
+
+removal_email: "myremovals@example.com"
+removal_email_password: ""
+imap_host: "imap.gmail.com"
+imap_port: 993
+
+twocaptcha_key: ""
+
+proxy:
+  enabled: false
+  url: ""

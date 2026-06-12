@@ -1,0 +1,30 @@
+# =============================================================================
+# Data Broker Removal — runs the whole app with: docker compose up
+# =============================================================================
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    volumes:
+      # Your personal config (read-only into the container).
+      - ./config.yaml:/config/config.yaml:ro
+      # Persist the SQLite database and screenshots on your machine.
+      - ./data/db:/data
+    environment:
+      PORT: 4000
+    # Exposed for debugging; the dashboard talks to it through the frontend proxy.
+    ports:
+      - "4000:4000"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      # Open http://localhost:8080 in your browser.
+      - "8080:80"
