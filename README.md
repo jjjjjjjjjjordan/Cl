@@ -145,6 +145,28 @@ Status meanings: `pending → submitted → verified → confirmed`, plus
 
 ---
 
+## Keeping the broker list healthy
+
+Broker sites move and shut down. To check that every opt-out and search link
+still works, open the **Overview** tab and click **Check broker links** — the
+results appear in a sortable table (errors and warnings float to the top).
+
+- `error` — dead link (404/410/5xx), timeout, or DNS failure. Needs fixing in
+  `data/brokers.json`.
+- `warning` — a `403`/`429` (the site likely blocks bots but still works), or a
+  redirect to a different domain (possible restructure). Worth a manual look.
+- `ok` — reachable.
+
+You can also run it from the command line, which writes
+`data/link-check-report.json` and exits non-zero if any hard errors are found:
+
+```bash
+cd backend
+npm run check-links
+```
+
+---
+
 ## Running without Docker (developers)
 
 You need Node.js 20+.

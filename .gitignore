@@ -10,6 +10,7 @@ data/screenshots/
 data/*.db
 data/*.db-shm
 data/*.db-wal
+data/link-check-report.json
 
 # Logs / env
 *.log

@@ -20,3 +20,7 @@ export const DB_PATH =
 
 export const SCREENSHOT_DIR =
   process.env.SCREENSHOT_DIR || path.join(PROJECT_ROOT, 'data', 'screenshots');
+
+export const LINK_REPORT_PATH =
+  process.env.LINK_REPORT_PATH ||
+  path.join(PROJECT_ROOT, 'data', 'link-check-report.json');

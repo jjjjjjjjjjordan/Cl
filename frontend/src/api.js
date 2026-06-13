@@ -25,4 +25,6 @@ export const api = {
   template: (jurisdiction, broker) =>
     req(`/templates/${jurisdiction}` + (broker ? `?broker=${broker}` : '')),
   logs: () => req('/logs'),
+  linkCheck: () => req('/link-check'),
+  runLinkCheck: () => req('/link-check/run', { method: 'POST' }),
 };

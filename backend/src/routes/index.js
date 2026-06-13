@@ -5,6 +5,7 @@ import profile from './profile.js';
 import templates from './templates.js';
 import logs from './logs.js';
 import stats from './stats.js';
+import linkCheck from './linkCheck.js';
 
 const router = Router();
 
@@ -14,5 +15,6 @@ router.use('/profile', profile);
 router.use('/templates', templates);
 router.use('/logs', logs);
 router.use('/stats', stats);
+router.use('/link-check', linkCheck);
 
 export default router;

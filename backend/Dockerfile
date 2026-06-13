@@ -23,7 +23,8 @@ ENV NODE_ENV=production \
     CONFIG_PATH=/config/config.yaml \
     BROKERS_PATH=/app/data/brokers.json \
     DB_PATH=/data/tracker.db \
-    SCREENSHOT_DIR=/data/screenshots
+    SCREENSHOT_DIR=/data/screenshots \
+    LINK_REPORT_PATH=/data/link-check-report.json
 
 EXPOSE 4000
 CMD ["node", "src/index.js"]

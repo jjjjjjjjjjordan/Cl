@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../api.js';
+import LinkChecker from './LinkChecker.jsx';
 
 const CARDS = [
   { key: 'total_brokers', label: 'Total brokers', color: 'bg-slate-800' },
@@ -50,6 +51,8 @@ export default function Overview({ onJump }) {
           <li>Handle <strong>Manual Queue</strong> brokers (they need a photo ID).</li>
         </ol>
       </div>
+
+      <LinkChecker />
     </div>
   );
 }
